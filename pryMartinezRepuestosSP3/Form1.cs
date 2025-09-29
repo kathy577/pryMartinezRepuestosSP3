@@ -31,11 +31,26 @@ namespace pryMartinezRepuestosSP3
                 MessageBox.Show("Seleccionar Marca");
             }
             if (cmbOrigen.SelectedIndex == -1)
-            { 
+            {
                 MessageBox.Show("Seleccionar Origen", "ERROR", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
             }
-            
+            for (int i = 0; i < Contador; i++ + )
+            {
+                if repuestos[i].Numero == Numero)
+            }
+            {
+                MessageBox.Show("Ya existe un repuesto con ese numero", "ERROR", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            repuestos[Contador].Marca = Marca;
+            repuestos[Contador].Origen = Origen;
+            repuestos[Contador].Descripcion = Descripcion;
+            repuestos[Contador].Precio = Precio;
+            Contador++;
+            MessageBox("Repuesto guardado correctamente");
+
+
+
 
 
 
@@ -51,12 +66,14 @@ namespace pryMartinezRepuestosSP3
         }
         public struct Repuesto
         {
-            
+
 
 
 
 
         }
+       
+
     }
  
 
