@@ -6,15 +6,13 @@ namespace pryMartinezRepuestosSP3
         {
             InitializeComponent();
         }
-        int Contador = 0;
-        Repuesto[] repuestos = new
-        Repuesto[100];
-        public string Marca;
-        public string Origen;
-        public int Numero;
-        public string Descripcion;
-        public float Precio;
-
+        int indice = 0;
+        int vNumeroRepuestos = 0;  
+        int vMarca = 0;
+        int vOrigen = 0;    
+        decimal vTotal = 0;
+        string vDescripcion = "";
+        string[] vectorRepuesto = new string[100];
         private void comboBox2_SelectedIndexChanged(object sender, EventArgs e)
         {
 
@@ -59,7 +57,12 @@ namespace pryMartinezRepuestosSP3
 
         private void Form1_Load(object sender, EventArgs e)
         {
-
+            cmbMarca.Items.Add("(P)Peugeot");
+            cmbMarca.Items.Add("(f) Fiat");
+            cmbMarca.Items.Add("(R) Renault");
+            cmbOrigen.Items.Add("Importado");
+            cmbOrigen.Items.Add("Nacinal");
+            
 
 
 
